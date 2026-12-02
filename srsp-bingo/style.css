@@ -17,7 +17,7 @@ h1 {
     width: 90vw;
     max-width: 700px;
     gap: 0px;
-    margin: auto;
+    margin: 5vw auto;
 }
 
 .board div {
@@ -45,7 +45,7 @@ h1 {
     width: 90vw;
     max-width: 800px;
     gap: 0px;
-    margin: 1vw auto;
+    margin: 1.5vw auto;
 }
 
 button {
