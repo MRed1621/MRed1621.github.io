@@ -14,7 +14,7 @@ h1 {
 .board {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    width: 90vw;
+    width: 95vw;
     max-width: 700px;
     gap: 0px;
     margin: auto;
@@ -27,7 +27,7 @@ h1 {
 
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
-    font-size: clamp(0.6rem, 1vw, 1.2rem);
+    font-size: clamp(0.4rem, 1vw, 1.2rem);
     line-height: normal;
     white-space: normal;
     overflow-wrap: break-word;
