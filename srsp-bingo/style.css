@@ -6,7 +6,7 @@ body {
 h1 {
     text-align: center;
     color: black;
-    font-size: 40px;
+    font-size: 3rem;
     /* text-shadow: -1px 0 1px rgb(253, 183, 25), 0 1px 1px rgb(253, 183, 25), 1px 0 1px rgb(253, 183, 25), 0 -1px 1px rgb(253, 183, 25);
     /* text-shadow: 1px 1px 3px rgb(253, 183, 25); */
 }
