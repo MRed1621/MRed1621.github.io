@@ -16,7 +16,7 @@ const bingoCards = [
     "Really awkward intro",
     "Bicentennial parade",
     "\"I almost quit...\"",
-    "KKΨ or TBS shoutout",
+    "KKΨ, TBS, ΦMA, or SAI shoutout",
     "Section diss",
     "Gasparilla Bowl",
     "Really long speech",
@@ -33,8 +33,8 @@ const bingoCards = [
     "Marching 4 to 5 through NYC",
     "\"Mizzou was\'t my first choice\"",
     "K-State game",
-    "Drake reference",
-    "Cotton Bowl Whataburger",
+    "Drake Whitman reference",
+    "Cotton Bowl",
     "\"I\'ve been here for 5 years...\"",
     "Pre-written speech",
     "Genuinely bad advice",
@@ -47,7 +47,8 @@ const bingoCards = [
     "Germany airport",
     "London Tattoo",
     "Pirate token (Redshaw has it btw)",
-    "Something completely unrelated to M2/band"
+    "Something completely unrelated to M2/band",
+    "#MakingMemories"
 ];
 
 
