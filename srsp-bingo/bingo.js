@@ -18,7 +18,7 @@ const bingoCards = [
     "\"I almost quit...\"",
     "KKΨ or TBS shoutout",
     "Section diss",
-    "Gasparilla Bowl mention",
+    "Gasparilla Bowl",
     "Really long speech",
     "Cries",
     "Spot the robot dog",
@@ -27,17 +27,17 @@ const bingoCards = [
     "\"To keep it short...\" (it was, in fact, not short)",
     "Mentions coming from a different state",
     "Hugs a director",
-    "Mentions Tipperary",
+    "Ireland trip",
     "Mentions weather of a football game",
     "\"Go tigers\"",
     "Marching 4 to 5 through NYC",
     "\"Mizzou was\'t my first choice\"",
-    "K-State field goal",
+    "K-State game",
     "Drake reference",
     "Cotton Bowl Whataburger",
     "\"I\'ve been here for 5 years...\"",
     "Pre-written speech",
-    "Bad advice",
+    "Genuinely bad advice",
     "\"It all went by so quick\"",
     "Roommate shoutout",
     "Band camp story",
@@ -45,7 +45,9 @@ const bingoCards = [
     "Texas game",
     "Mamma Mia",
     "Germany airport",
-    "London"
+    "London Tattoo",
+    "Pirate token (Redshaw found it btw)",
+    "Something completely unrelated to M2/band"
 ];
 
 
