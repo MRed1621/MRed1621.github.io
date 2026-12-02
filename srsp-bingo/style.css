@@ -44,15 +44,14 @@ h1 {
     justify-content: center;
     width: 90vw;
     max-width: 800px;
-    gap: 0px;
-    margin: 2vw auto;
+    margin: 2vh auto;
 }
 
 button {
     background-color: white;
     border: 2px solid black;
     border-radius: 5px;
-    margin: 1.8vw auto;
+    margin: auto;
     padding: 5px;
     font-size: x-large;
 
