@@ -8,40 +8,44 @@ const bingoCards = [
     "Section slogan",
     "Bad word",
     "Mini Mizzou story",
-    "Says something that obviously pisses off the directors",
+    "Says something that obviously pisses off Knopps",
     "Heyyy maybe don\'t say this to a large group of people",
     "Breathes into the mic really loudly",
     "Significant other mention",
-    "\"I started on the waitlist\"",
+    "\"I started on the waitlist...\"",
     "Really awkward intro",
     "Bicentennial parade",
     "\"I almost quit...\"",
     "KKΨ or TBS shoutout",
     "Section diss",
-    "Gasparilla Bowl or Armed Forces Bowl",
+    "Gasparilla Bowl mention",
     "Really long speech",
     "Cries",
-    "Spot the dog",
+    "Spot the robot dog",
     "Band bunch",
     "I\'ve never seen this person in my life",
-    "\"To keep it short...\" (it was not, in fact, short)",
+    "\"To keep it short...\" (it was, in fact, not short)",
     "Mentions coming from a different state",
     "Hugs a director",
-    "Tipperary",
+    "Mentions Tipperary",
     "Mentions weather of a football game",
     "\"Go tigers\"",
     "Marching 4 to 5 through NYC",
     "\"Mizzou was\'t my first choice\"",
     "K-State field goal",
     "Drake reference",
-    "Whataburger",
-    "Stripper shenanigans (yes, seriously)",
+    "Cotton Bowl Whataburger",
     "\"I\'ve been here for 5 years...\"",
     "Pre-written speech",
     "Bad advice",
     "\"It all went by so quick\"",
     "Roommate shoutout",
-    "Band camp story"
+    "Band camp story",
+    "Spirit cup",
+    "Texas game",
+    "Mamma Mia",
+    "Germany airport",
+    "London"
 ];
 
 
@@ -85,6 +89,21 @@ function resetBoard() {
     board[12].style.setProperty("background-color", "rgb(253, 183, 25)");
 }
 
+function changeBackground() {
+    if(!dkBackground) {
+        document.body.style.setProperty("background-image", "url(knopps-photo.jpg)");
+        document.body.style.setProperty("background-repeat", "repeat");
+        document.getElementById("bs").style.setProperty("text-shadow", "-1px 0 1px rgb(253, 183, 25), 0 1px 1px rgb(253, 183, 25), 1px 0 1px rgb(253, 183, 25), 0 -1px 1px rgb(253, 183, 25)");
+        dkBackground = true;
+    }
+    else {
+        document.body.style.setProperty("background-image", "none");
+        document.body.style.setProperty("background-repeat", "no-repeat");
+        document.getElementById("bs").style.setProperty("text-shadow", "none");
+        dkBackground = false;
+    }
+}
+
 
 const b = document.querySelector(".board").children;
 const bSize = 25;
@@ -102,3 +121,7 @@ let resetButton = document.getElementById("r-butt");
 let newButton = document.getElementById("n-butt");
 resetButton.addEventListener("click", resetBoard);
 newButton.addEventListener("click", generateBoard);
+
+let dkBackground = false;
+let dkButton = document.getElementById("dk-butt");
+dkButton.addEventListener("click", changeBackground);

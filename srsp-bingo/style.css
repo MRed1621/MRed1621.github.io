@@ -1,13 +1,13 @@
 body {
-    background-image: url(knopps-photo.jpg);
-    background-repeat: repeat;
+    /* background-image: url(knopps-photo.jpg);
+    background-repeat: repeat; */
 }
 
 h1 {
     text-align: center;
     color: black;
     font-size: 40px;
-    text-shadow: -1px 0 1px rgb(253, 183, 25), 0 1px 1px rgb(253, 183, 25), 1px 0 1px rgb(253, 183, 25), 0 -1px 1px rgb(253, 183, 25);
+    /* text-shadow: -1px 0 1px rgb(253, 183, 25), 0 1px 1px rgb(253, 183, 25), 1px 0 1px rgb(253, 183, 25), 0 -1px 1px rgb(253, 183, 25);
     /* text-shadow: 1px 1px 3px rgb(253, 183, 25); */
 }
 
@@ -38,13 +38,22 @@ h1 {
     justify-content: center;
 }
 
+.buttons {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    width: 90vw;
+    max-width: 800px;
+    gap: 0px;
+    margin: auto;
+}
+
 button {
-    display: block;
     background-color: white;
     border: 2px solid black;
     border-radius: 5px;
     margin: 1.75vw auto;
-    padding: 5px;
+    padding: 7px;
     font-size: x-large;
 
     font-family: Arial, Helvetica, sans-serif;
