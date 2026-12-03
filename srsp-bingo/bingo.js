@@ -43,7 +43,6 @@ const bingoCards = [
     "Band camp story",
     "Spirit cup",
     "Texas game",
-    "Mamma Mia",
     "Germany airport",
     "London Tattoo",
     "Pirate token (Redshaw has it btw)",
