@@ -50,6 +50,7 @@ const bingoCards = [
     "#MakingMemories",
     "Mentions anything related to gooning"
 ];
+//update to the website you stinking piece of shit
 
 
 function randomSubset(arr, k) {
@@ -119,6 +120,7 @@ for(let i = 0; i < bSize; i++) {
     board[i].addEventListener("mouseover", tileFunct);
     board[i].addEventListener("mouseout", tileFunct);
 }
+
 
 let resetButton = document.getElementById("r-butt");
 let newButton = document.getElementById("n-butt");
