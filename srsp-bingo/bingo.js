@@ -31,7 +31,7 @@ const bingoCards = [
     "Mentions weather of a football game",
     "\"Go tigers\"",
     "Marching 4 to 5 through NYC",
-    "\"Mizzou was\'t my first choice\"",
+    "\"Mizzou wasn\'t my first choice\"",
     "K-State game",
     "Drake Whitman reference",
     "Cotton Bowl",
@@ -48,7 +48,8 @@ const bingoCards = [
     "Pirate token",
     "Something completely unrelated to M2/band",
     "Mentions anything related to gooning",
-    "#Making Memories"
+    "#Making Memories",
+    "Corniest thing imaginable"
 ];
 //update to the website you stinking piece of shit
 
