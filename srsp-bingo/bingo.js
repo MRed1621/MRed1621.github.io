@@ -47,8 +47,7 @@ const bingoCards = [
     "London Tattoo",
     "Pirate token (Redshaw has it btw)",
     "Something completely unrelated to M2/band",
-    "#MakingMemories",
-    "Patrick plays 4\'33\" then swears for the remaining 27 secs"
+    "#MakingMemories"
 ];
 
 
