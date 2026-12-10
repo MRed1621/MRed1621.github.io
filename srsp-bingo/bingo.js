@@ -47,7 +47,6 @@ const bingoCards = [
     "London Tattoo",
     "Pirate token",
     "Something completely unrelated to M2/band",
-    "Mentions anything related to gooning",
     "#Making Memories",
     "Corniest thing imaginable"
 ];
